@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Dessert Clicker</string>
+    <string name="desserts_sold">Postres vendidos</string>
+    <string name="total_revenue">Ingresos totales</string>
+    <string name="share">Compartir</string>
+</resources>

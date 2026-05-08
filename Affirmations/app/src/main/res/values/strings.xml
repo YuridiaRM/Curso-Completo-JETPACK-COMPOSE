@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">Soy capaz de aprender Android.</string>
+    <string name="affirmation2">Mi código es limpio y eficiente.</string>
+    <string name="affirmation3">Las TICs son mi pasión.</string>
+</resources>

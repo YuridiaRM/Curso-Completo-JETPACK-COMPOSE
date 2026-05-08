@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Superheroes</string>
+
+    <string name="hero1">Nick the Night and Day</string>
+    <string name="description1">The simplest hero, Nick has an amazing powerset of night and day.</string>
+
+    <string name="hero2">Reality Redactor</string>
+    <string name="description2">Edits reality itself to ensure every build is successful and bug-free.</string>
+
+    <string name="hero3">The Opitimizer</string>
+    <string name="description3">With the power of efficiency, no algorithm is too slow for this hero.</string>
+
+    <string name="hero4">Data Driver</string>
+    <string name="description4">Steers through massive datasets with ease, finding insights in seconds.</string>
+
+    <string name="hero5">Dynamic Duo</string>
+    <string name="description5">Twice the power, twice the fun. They handle multiple tasks at once.</string>
+
+    <string name="hero6">The Architect</string>
+    <string name="description6">Builds solid structures that stand the test of time and heavy traffic.</string>
+</resources>

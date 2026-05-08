@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">30 Days of Kotlin</string>
+    <string name="day">Día</string>
+
+    <string name="title1">Val vs Var</string>
+    <string name="tip1">Usa \'val\' para valores que no cambian y \'var\' para los que sí. ¡Prioriza siempre la inmutabilidad!</string>
+
+    <string name="title2">Null Safety</string>
+    <string name="tip2">Evita el error más común de Java usando el operador \'?\'. Kotlin te obliga a manejar los nulos desde el código.</string>
+
+    <string name="title3">Smart Casts</string>
+    <string name="tip3">Kotlin es inteligente: si ya verificaste que una variable es de un tipo, no necesitas volver a convertirla (cast).</string>
+
+    <string name="title4">String Templates</string>
+    <string name="tip4">Deja de concatenar con \'+\'. Usa el signo \'$\' dentro de las comillas para insertar variables directamente.</string>
+
+    <string name="title5">Data Classes</string>
+    <string name="tip5">Ideal para modelos de datos. Kotlin genera automáticamente toString(), equals() y hashCode() por ti.</string>
+</resources>

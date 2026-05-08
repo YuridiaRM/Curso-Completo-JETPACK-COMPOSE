@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Woof</string>
+
+    <string name="dog_name_1">Koda</string>
+    <string name="dog_name_2">Lola</string>
+    <string name="dog_name_3">Pascual</string>
+
+    <string name="dog_description_1">Le encanta morder calcetines y correr en el parque.</string>
+    <string name="dog_description_2">Experta en dormir 18 horas al día.</string>
+    <string name="dog_description_3">Amante de las pelotas de tenis y el lodo.</string>
+    <string name="years_old">%1$d years old</string>
+</resources>

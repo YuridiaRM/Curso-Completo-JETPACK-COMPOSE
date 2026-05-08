@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="full_name">Yuridia Itzel Ruiz Mendoza</string>
+    <string name="title">Estudiante de TICs - Aplicaciones Móviles</string>
+    <string name="phone_number">+52 (123) 456 7890</string>
+    <string name="social_media">@YuridiaTallerBD</string>
+    <string name="email">yuridia.ruiz@university.edu</string>
+</resources>
